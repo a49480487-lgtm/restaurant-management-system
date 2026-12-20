@@ -50,11 +50,3 @@ javac *.java
 java Main
 ```
 
-## Team
-
-- Abdullah Al-Shahat Mohamed (Team Leader)
-- Ahmed Mohamed Khafagy
-- Omar Tamer
-- Mamdouh Walid
-- Hassan Mohamed Hassan
-- Mahmoud Ahmed El-Sayed
