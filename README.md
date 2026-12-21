@@ -1,4 +1,19 @@
-# Restaurant Management System
+<div align="center">
+
+# restaurant-management-system
+
+**A console restaurant manager in Java: a linked-list menu, an array-backed order queue, validated input.**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen?style=flat-square)
+
+```console
+$ javac *.java && java Main
+```
+
+</div>
+
+---
 
 A console-based restaurant management system written in Java, built as a Data Structures course project.
 
@@ -49,4 +64,3 @@ You need a JDK (Java 17 or later).
 javac *.java
 java Main
 ```
-
